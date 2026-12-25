@@ -149,3 +149,29 @@ make build
 ## License
 
 [MIT License](LICENSE) © Arpit Bhayani
+
+
+## Authentication
+
+px0 API uses bearer tokens (JWT).
+
+### Obtain a token
+```bash
+curl -X POST https://px0.example.com/api/auth/login \
+  -d '{"email":"you@example.com","password":"xxx"}'
+# → {"accessToken":"...","refreshToken":"..."}
+```
+
+### Use a token
+```bash
+curl -H 'Authorization: Bearer $TOKEN' https://px0.example.com/api/v1/items
+```
+
+### Token Lifecycle
+| Token | TTL | Refreshable |
+|-------|-----|-------------|
+| Access | 15 min | No |
+| Refresh | 7 days | Yes (rotating) |
+
+### Scopes
+`read:items`, `write:items`, `admin:users`, `admin:system`
