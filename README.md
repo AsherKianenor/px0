@@ -175,3 +175,24 @@ curl -H 'Authorization: Bearer $TOKEN' https://px0.example.com/api/v1/items
 
 ### Scopes
 `read:items`, `write:items`, `admin:users`, `admin:system`
+
+
+---
+
+Thanks for making it to the bottom of the README! 🙌
+
+If px0 helped you or your team:
+
+- ⭐ Star this repo — it's the single biggest way to show support
+- 🐛 Report bugs — we read every issue
+- 💡 Share ideas — discussions are open to everyone
+- 🤝 Contribute — we welcome PRs from all skill levels
+- 💜 Sponsor — keep this project sustainable
+
+Crafted with ❤️ by the AsherKianenor/px0 community.
+
+[![Last commit](https://img.shields.io/github/last-commit/AsherKianenor/px0)](https://github.com/AsherKianenor/px0/commits/main)
+[![Open issues](https://img.shields.io/github/issues/AsherKianenor/px0)](https://github.com/AsherKianenor/px0/issues)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+Made with coffee, curiosity, and way too many late nights. 🌙
